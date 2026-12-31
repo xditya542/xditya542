@@ -1,14 +1,12 @@
 <div align="center">
 
-# Aditya Kumar
-
-### Final-year B.E. AIML Student | Java Backend + AI Projects
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Aditya%20Kumar&fontSize=42&fontColor=ffffff&desc=Final-year%20B.E.%20AIML%20Student%20%7C%20Java%20Backend%20%2B%20AI%20Projects&descSize=16&descAlignY=68" width="100%" />
 
 **ISBM College of Engineering, Pune (SPPU)**
 
-[AgentCoder Live Demo](https://agent-coder-eight.vercel.app/) ·
-[GitHub](https://github.com/xditya542) ·
-[Email](mailto:aditya.kr14804@gmail.com)
+[![AgentCoder Live Demo](https://img.shields.io/badge/AgentCoder-Live%20Demo-2ea44f?style=for-the-badge)](https://agent-coder-eight.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-xditya542-black?style=for-the-badge&logo=github)](https://github.com/xditya542)
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-blue?style=for-the-badge&logo=gmail)](mailto:aditya.kr14804@gmail.com)
 
 </div>
 
@@ -18,9 +16,18 @@
 
 ```java
 public class AdityaKumar {
-    String role = "B.E. AIML Student";
-    String college = "ISBM College, Pune";
-    String[] skills = {"Java", "Spring Boot", "Python", "AI"};
+
+    String role = "Final-year B.E. AIML Student";
+    String college = "ISBM College of Engineering, Pune";
+
+    String[] skills = {
+        "Java", "Spring Boot", "Python", "React", "AI"
+    };
+
+    String[] projects = {
+        "AgentCoder", "RAG AI Teaching Assistant"
+    };
+
     String goal = "Become a good software developer";
 }
 ```
@@ -39,11 +46,11 @@ software development internships.
 
 <img src="https://skillicons.dev/icons?i=java,python,js" height="48" alt="Java, Python, JavaScript" />
 
-**Backend · Frontend · Databases**
+**Backend - Frontend - Databases**
 
 <img src="https://skillicons.dev/icons?i=spring,react,html,css,postgres,mysql" height="48" alt="Spring, React, HTML, CSS, PostgreSQL, MySQL" />
 
-**Tools · Workflow**
+**Tools - Workflow**
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel" height="48" alt="Git, GitHub, VS Code, Vercel" />
 
@@ -69,7 +76,7 @@ score, issues, fixed code, complexity analysis and dry run.
 
 `Java` `Spring Boot` `React` `PostgreSQL` `JWT`
 
-[Live Demo](https://agent-coder-eight.vercel.app/) ·
+[Live Demo](https://agent-coder-eight.vercel.app/) -
 [Explore repository](https://github.com/xditya542/agentCoder)
 
 </td>
@@ -104,7 +111,7 @@ assets, with role-based access control and audit logging.
 
 ### Currently Learning
 
-- Spring Boot internals - Beans, IoC, Dependency Injection
+- Spring Boot internals
 - Data Structures and Algorithms
 - SQL and database design
 
@@ -116,6 +123,6 @@ assets, with role-based access control and audit logging.
 
 <div align="center">
 
-**Pune, India** · aditya.kr14804@gmail.com
+**Pune, India** - aditya.kr14804@gmail.com
 
 </div>
