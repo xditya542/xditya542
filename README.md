@@ -1,12 +1,14 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Aditya%20Kumar&fontSize=42&fontColor=ffffff&desc=Final-year%20B.E.%20AIML%20Student%20%7C%20Java%20Backend%20%2B%20AI%20Projects&descSize=16&descAlignY=68" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=170&section=header&text=Namaste,%20I%27m%20Aditya%20Kumar&fontSize=36&fontColor=ffffff&desc=Java%20Backend%20Developer%20%7C%20AI%20Project%20Builder&descSize=17&descAlignY=66" width="100%" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2600&pause=900&color=14B8A6&center=true&vCenter=true&width=620&lines=Building+AgentCoder+-+Multi-Agent+Coding+Assistant;Final-year+B.E.+AIML+Student+at+ISBM+Pune;Java+%7C+Spring+Boot+%7C+Python+%7C+AI" alt="Typing introduction" />
 
 **ISBM College of Engineering, Pune (SPPU)**
 
-[![AgentCoder Live Demo](https://img.shields.io/badge/AgentCoder-Live%20Demo-2ea44f?style=for-the-badge)](https://agent-coder-eight.vercel.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-xditya542-black?style=for-the-badge&logo=github)](https://github.com/xditya542)
-[![Email](https://img.shields.io/badge/Email-Contact%20Me-blue?style=for-the-badge&logo=gmail)](mailto:aditya.kr14804@gmail.com)
+[![AgentCoder Live Demo](https://img.shields.io/badge/AgentCoder-Live%20Demo-14b8a6?style=flat-square)](https://agent-coder-eight.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-xditya542-111827?style=flat-square&logo=github)](https://github.com/xditya542)
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-2563eb?style=flat-square&logo=gmail)](mailto:aditya.kr14804@gmail.com)
 
 </div>
 
@@ -111,7 +113,7 @@ assets, with role-based access control and audit logging.
 
 ### Currently Learning
 
-- Spring Boot internals
+- Spring Boot internals 
 - Data Structures and Algorithms
 - SQL and database design
 
