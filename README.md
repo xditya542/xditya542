@@ -18,14 +18,10 @@
 
 ```java
 public class AdityaKumar {
-    String role = "Final-year B.E. AIML Student";
-    String college = "ISBM College of Engineering, Pune";
-    String[] focus = {"Java", "Spring Boot", "AI Projects", "Backend Development"};
-    String mindset = "Build practical projects and understand them deeply.";
-
-    public String currentMission() {
-        return "Become a strong software developer through real projects.";
-    }
+    String role = "B.E. AIML Student";
+    String college = "ISBM College, Pune";
+    String[] skills = {"Java", "Spring Boot", "Python", "AI"};
+    String goal = "Become a good software developer";
 }
 ```
 
