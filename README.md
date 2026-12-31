@@ -1,58 +1,125 @@
-# Hi, I'm Aditya Kumar
+<div align="center">
 
-**Final-year B.E. student in Artificial Intelligence and Machine Learning**
-ISBM College of Engineering, Pune (SPPU)
+# Aditya Kumar
+
+### Final-year B.E. AIML Student | Java Backend + AI Projects
+
+**ISBM College of Engineering, Pune (SPPU)**
+
+[AgentCoder Live Demo](https://agent-coder-eight.vercel.app/) ·
+[GitHub](https://github.com/xditya542) ·
+[Email](mailto:aditya.kr14804@gmail.com)
+
+</div>
+
+---
+
+## 01 / THE DEVELOPER
+
+```java
+public class AdityaKumar {
+    String role = "Final-year B.E. AIML Student";
+    String college = "ISBM College of Engineering, Pune";
+    String[] focus = {"Java", "Spring Boot", "AI Projects", "Backend Development"};
+    String mindset = "Build practical projects and understand them deeply.";
+
+    public String currentMission() {
+        return "Become a strong software developer through real projects.";
+    }
+}
+```
 
 I like building practical projects with Java, Spring Boot, Python and AI.
 Currently I am learning backend development deeply and preparing for
 software development internships.
 
-## Tech Stack
+---
 
-- **Languages:** Java, Python, JavaScript, SQL
-- **Backend:** Spring Boot, Spring Security (JWT), REST APIs, JPA
-- **Frontend:** React.js, HTML, CSS
-- **Databases:** PostgreSQL, MySQL
-- **AI / ML:** RAG, Whisper, BGE-M3, Ollama, Qwen2.5
-- **Tools:** Git, GitHub, VS Code, Render, Vercel
+## 02 / TECH STACK
 
-## My Projects
+<div align="center">
 
-### AgentCoder - Multi-Agent Coding Assistant
+**Languages**
 
-An AI coding assistant where Planner, Coder, Sandbox and Reviewer agents
-work together to generate, run and review code from a simple prompt.
-It also has a Check My Code feature with score, issues, fixed code,
-complexity analysis and dry run.
+<img src="https://skillicons.dev/icons?i=java,python,js" height="48" alt="Java, Python, JavaScript" />
 
-- **Live Demo:** https://agent-coder-eight.vercel.app/
-- **GitHub:** https://github.com/xditya542/agentCoder
-- **Tech:** Java, Spring Boot, React, PostgreSQL, JWT, Email OTP
+**Backend · Frontend · Databases**
+
+<img src="https://skillicons.dev/icons?i=spring,react,html,css,postgres,mysql" height="48" alt="Spring, React, HTML, CSS, PostgreSQL, MySQL" />
+
+**Tools · Workflow**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel" height="48" alt="Git, GitHub, VS Code, Vercel" />
+
+</div>
+
+**AI / ML:** RAG, Whisper, BGE-M3, Ollama, Qwen2.5
+**Backend:** Spring Security (JWT), REST APIs, JPA, Email OTP
+
+---
+
+## 03 / SELECTED BUILDS
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### AgentCoder
+**Multi-Agent Coding Assistant**
+
+Planner, Coder, Sandbox and Reviewer agents work together to generate,
+run and review code from a simple prompt. Includes Check My Code with
+score, issues, fixed code, complexity analysis and dry run.
+
+`Java` `Spring Boot` `React` `PostgreSQL` `JWT`
+
+[Live Demo](https://agent-coder-eight.vercel.app/) ·
+[Explore repository](https://github.com/xditya542/agentCoder)
+
+</td>
+<td width="50%" valign="top">
 
 ### RAG-Based AI Teaching Assistant
+**Final-year BE Project**
 
-Final-year BE project. Students ask questions and the system answers only
-from recorded lecture videos or added PDF/DOCX/YouTube sources, with the
-video name and timestamp as proof. It runs locally with Ollama.
+Students ask questions and the system answers only from recorded lecture
+videos or added PDF/DOCX/YouTube sources, with video name and timestamp
+as proof. Runs locally with Ollama.
 
-- **GitHub:** https://github.com/xditya542/rag-ai-teaching-assistant
-- **Tech:** Python, Whisper, BGE-M3, Qwen2.5, Ollama, Streamlit
+`Python` `Whisper` `BGE-M3` `Qwen2.5` `Streamlit`
 
-### Secure Defense Asset Management System (SDAMS)
+[Explore repository](https://github.com/xditya542/rag-ai-teaching-assistant)
 
-A web application to securely manage, track and maintain defense-related
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### SDAMS
+**Secure Defense Asset Management System**
+
+Web application to securely manage, track and maintain defense-related
 assets, with role-based access control and audit logging.
 
-- **Tech:** React.js, Spring Boot, MySQL
+`React.js` `Spring Boot` `MySQL`
 
-## Currently Learning
+</td>
+<td width="50%" valign="top">
 
-- Spring Boot internals 
+### Currently Learning
+
+- Spring Boot internals - Beans, IoC, Dependency Injection
 - Data Structures and Algorithms
 - SQL and database design
 
-## Contact
+</td>
+</tr>
+</table>
 
-- **Email:** aditya.kr14804@gmail.com
-- **Location:** Pune, India
-- **GitHub:** https://github.com/xditya542
+---
+
+<div align="center">
+
+**Pune, India** · aditya.kr14804@gmail.com
+
+</div>
